@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Generator - MindfulMentor AI</title>
+    <link rel="stylesheet" href="css/joke-generator.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>😄 Joke Generator</h1>
+            <p class="subtitle">Take a break and enjoy a laugh!</p>
+        </header>
+
+        <main>
+            <div class="joke-card">
+                <div class="joke-content">
+                    <p id="jokeText" class="joke-text">Click the button below to get a random joke!</p>
+                    <p id="jokeType" class="joke-type"></p>
+                </div>
+                <div class="loading-spinner" id="loadingSpinner" style="display: none;">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="generateBtn" class="btn btn-primary">Get a Joke</button>
+                <button id="shareBtn" class="btn btn-secondary" disabled>Share</button>
+                <button id="copyBtn" class="btn btn-secondary" disabled>Copy</button>
+            </div>
+
+            <div class="joke-stats">
+                <p>Jokes loaded: <span id="jokeCount">0</span></p>
+            </div>
+
+            <div class="joke-history">
+                <h3>Recent Jokes</h3>
+                <ul id="historyList" class="history-list">
+                    <li class="empty-state">No jokes yet. Start by clicking "Get a Joke"!</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h3>About This Feature</h3>
+                <p>This joke generator uses the <strong>JokeAPI</strong> to fetch random jokes. It's a great way to take a mindfulness break and add some humor to your day!</p>
+                <p><strong>API:</strong> <a href="https://jokeapi.dev/" target="_blank">JokeAPI.dev</a></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 MindfulMentor AI - Bringing mindfulness and humor together</p>
+        </footer>
+    </div>
+
+    <script src="js/joke-generator.js"></script>
+</body>
+</html>
