@@ -1,53 +1,97 @@
-MindfulMentor Static Page
-A clean, responsive static landing page designed for the MindfulMentor project. This project serves as a foundational web interface to introduce users to mindfulness mentoring services and resources.
+# MindfulMentor Static Page 🌙🧘‍♂️
 
-Table of Contents
-Features
+A friendly, clean **static landing experience** for MindfulMentor—built with plain **HTML + Tailwind (CDN) + Vanilla JavaScript**.
 
-Tech Stack
+This repo is designed to be easy to host on any static platform (GitHub Pages, Netlify Static Sites, etc.) and quick to customize.
 
-Getting Started
+---
 
-Usage
+## ✨ What’s inside
 
-Contributing
+### 1) `index.html` — Main landing page
+A full “MindfulMentor” landing with:
+- **Calm, glassy UI theme** (smooth gradients + glow)
+- **Interactive breathing reset** (2-minute style session)
+- **Mood reset** (quick “choose how you feel” buttons)
+- **Mindful AI Chat widget modal** (front-end demo UI)
+- **Mindful Humor Break** using **JokeAPI** ✅
+- **Community challenges** call-to-action sections
+- **Cookie consent + Privacy / Terms / Data Rights modals**
 
-License
+### 2) `joke-generator.html` — Standalone Joke Generator page
+A simpler page focused on humor:
+- “Get a Joke” button
+- Share / copy controls (depending on the JS implementation)
+- Recent joke history
+- Uses **JokeAPI** for joke fetching
 
-Features
-Responsive Design: Optimized for desktop, tablet, and mobile viewing.
+---
 
-Minimalist Interface: Focused on user experience and clarity.
+## 🚀 Live behavior (important notes)
 
-[Insert Feature 1]: (e.g., Integrated contact form / Newsletter signup)
+### External APIs
+- **JokeAPI**: `https://jokeapi.dev/`
+  - The joke generator pages fetch jokes directly from the browser.
 
-[Insert Feature 2]: (e.g., Smooth scrolling navigation)
+### Styling dependencies
+- **Tailwind via CDN** (in `index.html`)
+- **Inter font** via Google Fonts
 
-Tech Stack
-HTML5
+---
 
-CSS3 (with [Flexbox/Grid/Tailwind/Bootstrap])
+## 🧩 Expected file structure
 
-JavaScript (Vanilla)
+Because these pages are standalone HTML, the assets they reference must exist in the right folders.
 
-[Other Tools/Libraries used]
+### For `index.html`
+- Works as-is in this repo because its styling + JavaScript are embedded in the file.
 
-Getting Started
-Prerequisites
-Ensure you have a modern web browser installed. No server-side environment is required as this is a static project.
+### For `joke-generator.html`
+This file expects external assets:
+- `css/joke-generator.css`
+- `js/joke-generator.js`
 
-Installation
-Clone the repository:
+If you move `joke-generator.html` into a different repository, make sure those folders (and files) are copied over too—otherwise you’ll see an unstyled page and/or missing functionality.
 
-git clone https://github.com/akshaypatel-dev/mindfulmentorstatic-page.git
+---
 
-2. Navigate to the project directory:
-   ```bash
-cd mindfulmentorstatic-page
-Open index.html in your preferred web browser.
+## 🛠️ Getting started
 
-Usage
-This project is intended to be used as [a portfolio piece / a landing page for a service / an educational tool]. You can customize the content by editing the index.html and style.css files directly.
+### Prerequisites
+- Any modern web browser
 
-Contributing
-Contributions are welcome! If you find a bug or have a suggestion for an improvement, please open an issue or submit a pull request.
+### Run locally
+No build step is required.
+1. Clone the repo
+2. Open `index.html` in your browser (or use a simple static server if you prefer)
+
+---
+
+## 🎛️ Customization tips
+
+- **Hero text / CTA buttons**: edit the copy inside `index.html`
+- **Instagram links & handle**: search for `mindfulmentor_ai`
+- **Breathing flow**: adjust the cycle timing logic in the embedded script in `index.html`
+- **Joke Generator UI / behavior**:
+  - Update `js/joke-generator.js`
+  - Update styles in `css/joke-generator.css`
+
+---
+
+## 🔗 Hosting
+
+Works well on:
+- Netlify (static)
+- GitHub Pages
+- Any static hosting provider
+
+---
+
+## 📜 License
+Add your license file (or link to it) before publishing.
+
+---
+
+## 🤝 Contributing
+If you want to improve the UI, add features, or fix the JokeAPI integration, open an issue or submit a pull request.
+
